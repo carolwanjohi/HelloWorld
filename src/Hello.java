@@ -43,5 +43,17 @@ public class Hello {
         String s = (isDomestic) ? "This car is domestic" : "This car is not domestic";
 
         System.out.println(s);
+
+        double firstValue = 20.00D;
+        double secondValue = 80.00D;
+        double valuesTotal = (firstValue + secondValue) * 100.00D;
+        System.out.println("Values total = " + valuesTotal);
+        double reminder = valuesTotal % 40.00D;
+        System.out.println("Reminder = " + reminder);
+        boolean isDivisible = reminder == 0.00D;
+        System.out.println("isDivisible = " + isDivisible);
+        if (!isDivisible) {
+            System.out.println("Got some reminder");
+        }
     }
 }
